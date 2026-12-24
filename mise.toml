@@ -1,0 +1,20 @@
+# The programs this configuration calls, installed by mise. macbook-playbook
+# links this file into ~/.config/mise/conf.d (its emacs-tools tag), so they work
+# in every folder. After a change, run `mise install`.
+#
+# A project's own mise.toml wins over this one. The servers that run on Node
+# must work with the oldest Node that a project pins (21, in mpereira-org).
+[tools]
+# Runs the npm servers outside a project that pins Node.
+node = "24"
+# vterm builds its module with it.
+cmake = "4.5.1"
+
+# Language servers for lsp-mode.
+"github:clojure-lsp/clojure-lsp" = "2026.10.15-11.42.38"
+"npm:pyright" = "1.1.414"
+"npm:@tailwindcss/language-server" = "0.16.0"
+# Version 6 needs Node 22.
+"npm:typescript-language-server" = "5.3.0"
+# Version 2 needs Node 22.
+"npm:yaml-language-server" = "1.25.0"
